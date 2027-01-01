@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Election &amp; Politics Simulator</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ivory: #0f172a;
+      --gold: #315c4c;
+      --green: #315c4c;
+      --muted: #475569;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ivory);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: rgba(212, 168, 83, 0.14);
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    h1 { font-size: 32px; margin: 12px 0 8px; letter-spacing: -0.02em; }
+    p.lead { color: var(--muted); font-size: 16px; margin: 0 0 28px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    a { color: var(--gold); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    .links { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 12px; }
+    .btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 8px;
+      background: var(--green);
+      color: var(--ivory);
+      font-weight: 700;
+    }
+    .btn.secondary {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--gold);
+    }
+    footer { margin-top: 32px; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">Offline Political Strategy Game</span>
+    <h1>Election &amp; Politics Simulator</h1>
+    <p class="lead">Build a political party, forge alliances, pass legislation, and win elections across India and the United States — 100% offline.</p>
+
+    <div class="card">
+      <strong>Legal &amp; Store Documentation</strong>
+      <div class="links">
+        <a class="btn" href="./privacy.html">Privacy Policy</a>
+        <a class="btn secondary" href="./terms.html">Terms &amp; Conditions</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <strong>Simulation Disclaimer</strong>
+      <p style="margin:8px 0 0;color:var(--muted);">
+        Election Tycoon: Politics Sim is a fictional strategy game created purely for entertainment and simulation gameplay. It is not affiliated with any political party, the Election Commission of India, or the Government of the United States.
+      </p>
+    </div>
+
+    <footer>Copyright &copy; 2027 Election Tycoon. All rights reserved.</footer>
+  </div>
+</body>
+</html>
