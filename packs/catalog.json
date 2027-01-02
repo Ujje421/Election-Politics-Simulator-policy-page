@@ -1,0 +1,80 @@
+[
+  {
+    "id": "india_real_2026",
+    "title": "India 2026 · Original Parties",
+    "subtitle": "543 Lok Sabha + 245 Rajya Sabha · BJP, INC, SP, AITC, DMK, TDP, JD(U), AAP, BSP & all major state parties.",
+    "countryId": "india",
+    "yearLabel": "2026",
+    "version": 1,
+    "sizeKb": 266,
+    "downloadUrl": "https://ujje421.github.io/Election-Politics-Simulator-policy-page/packs/india_real_2026.json",
+    "partyPreview": [
+      "BJP",
+      "INC",
+      "SP",
+      "AITC",
+      "DMK",
+      "TDP",
+      "JD(U)",
+      "AAP"
+    ],
+    "isFree": true
+  },
+  {
+    "id": "india_late_2026",
+    "title": "India Late 2026 · Winter Session",
+    "subtitle": "December 2026 parliamentary snapshot with active bills, alliance dynamics, and state assembly shifts.",
+    "countryId": "india",
+    "yearLabel": "Dec 2026",
+    "version": 1,
+    "sizeKb": 266,
+    "downloadUrl": "https://ujje421.github.io/Election-Politics-Simulator-policy-page/packs/india_late_2026.json",
+    "partyPreview": [
+      "BJP",
+      "INC",
+      "SP",
+      "AITC",
+      "DMK",
+      "TDP",
+      "JD(U)",
+      "SS"
+    ],
+    "isFree": true
+  },
+  {
+    "id": "usa_real_2026",
+    "title": "USA 2026 · Original Parties",
+    "subtitle": "435 House + 100 Senate + 538 Electoral College · Democratic, Republican, Libertarian, Green & Constitution.",
+    "countryId": "usa",
+    "yearLabel": "2026",
+    "version": 1,
+    "sizeKb": 208,
+    "downloadUrl": "https://ujje421.github.io/Election-Politics-Simulator-policy-page/packs/usa_real_2026.json",
+    "partyPreview": [
+      "DEM",
+      "REP",
+      "LIB",
+      "GRN",
+      "CON"
+    ],
+    "isFree": true
+  },
+  {
+    "id": "usa_late_2026",
+    "title": "USA Late 2026 · Post-Midterms",
+    "subtitle": "December 2026 post-midterm Congress snapshot with updated House, Senate classes, and 2028 cycle.",
+    "countryId": "usa",
+    "yearLabel": "Dec 2026",
+    "version": 1,
+    "sizeKb": 209,
+    "downloadUrl": "https://ujje421.github.io/Election-Politics-Simulator-policy-page/packs/usa_late_2026.json",
+    "partyPreview": [
+      "DEM",
+      "REP",
+      "LIB",
+      "GRN",
+      "CON"
+    ],
+    "isFree": true
+  }
+]
