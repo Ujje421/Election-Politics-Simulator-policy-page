@@ -1,12 +1,33 @@
 [
   {
+    "id": "india_real_2027",
+    "title": "India Jan 2027 · Current Landscape",
+    "subtitle": "Jan 2027 snapshot: NDA vs restructured INDIA Bloc (DMK/AAP exited), TVK in TN, BJP in WB/Odisha, BRS, NPP, SAD, JJP & 35+ parties.",
+    "countryId": "india",
+    "yearLabel": "Jan 2027",
+    "version": 1,
+    "sizeKb": 428,
+    "downloadUrl": "https://ujje421.github.io/Election-Politics-Simulator-policy-page/packs/india_real_2027.json",
+    "partyPreview": [
+      "BJP",
+      "INC",
+      "TVK",
+      "SP",
+      "AITC",
+      "DMK",
+      "AAP",
+      "BRS"
+    ],
+    "isFree": true
+  },
+  {
     "id": "india_real_2026",
     "title": "India 2026 · Original Parties",
     "subtitle": "543 Lok Sabha + 245 Rajya Sabha · BJP, INC, SP, AITC, DMK, TDP, JD(U), AAP, BSP & all major state parties.",
     "countryId": "india",
     "yearLabel": "2026",
     "version": 1,
-    "sizeKb": 266,
+    "sizeKb": 267,
     "downloadUrl": "https://ujje421.github.io/Election-Politics-Simulator-policy-page/packs/india_real_2026.json",
     "partyPreview": [
       "BJP",
@@ -27,7 +48,7 @@
     "countryId": "india",
     "yearLabel": "Dec 2026",
     "version": 1,
-    "sizeKb": 266,
+    "sizeKb": 267,
     "downloadUrl": "https://ujje421.github.io/Election-Politics-Simulator-policy-page/packs/india_late_2026.json",
     "partyPreview": [
       "BJP",
@@ -48,7 +69,7 @@
     "countryId": "usa",
     "yearLabel": "2026",
     "version": 1,
-    "sizeKb": 208,
+    "sizeKb": 209,
     "downloadUrl": "https://ujje421.github.io/Election-Politics-Simulator-policy-page/packs/usa_real_2026.json",
     "partyPreview": [
       "DEM",
